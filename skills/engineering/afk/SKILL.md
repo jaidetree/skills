@@ -25,8 +25,8 @@ If `docs/agents/vault.md` is absent, tell the user to run `/setup-project-vault`
 5. **Waves, in order.** For each wave in `Workflow.md`:
    1. Skip stems already in `Done/`. Skip stems whose `blocked_by` is a straggler this run.
    2. One fresh subagent per remaining stem, each in its own worktree branched from the feature branch. Tell it to call the Skill tool with "slice" on that stem, and to hand back only: stem, branch, worktree, `SCOPED_CHECK`, manual-test stubs.
-   3. **Integrate** as each reports, in dispatch order, following the Integrate heading (merge into the feature branch; no gate here). Finish an in-progress merge rather than aborting. Delete the worktree.
-   4. **Close.** If Close says unattended and `SCOPED_CHECK` is `pass` or `none`, move `Review` → `Done` and commit that move. Otherwise leave it in `Review`, log it as a **straggler** with one line of why, and still keep the merged diff.
+   3. **Integrate** as each reports, in dispatch order: merge the worktree into the feature branch (no gate here). Finish an in-progress merge rather than aborting. Delete the worktree.
+   4. **Close.** If `SCOPED_CHECK` is `pass` or `none`, move `Review` → `Done` and commit that move. Otherwise leave it in `Review`, log it as a **straggler** with one line of why, and still keep the merged diff.
 
 6. **Gate.** After the last wave, run Final verification once on the feature branch. Fix failures in a fresh subagent on that branch. Root records pass/fail, not logs.
 

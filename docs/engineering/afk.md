@@ -23,7 +23,7 @@ A vault tracker from [setup-project-vault](https://aihero.dev/skills-setup-proje
 
 A **wave** is a set of tickets that do not block each other. `afk` dispatches a whole wave at once, merges each worktree into the feature branch (no gate there), then starts the next wave. After the last wave it runs Final verification **once**.
 
-Close comes from `Workflow.md`: unattended runs move a ticket to `Done` when per-ticket checks pass. Stragglers stay in `Review` with a one-line reason; their diff still merges.
+Close is fixed, not a `Workflow.md` choice: an unattended run moves a ticket to `Done` when its per-ticket checks pass. Stragglers stay in `Review` with a one-line reason; their diff still merges.
 
 Environment lists missing MCPs up front so you can connect them while waves run.
 

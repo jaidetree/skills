@@ -40,7 +40,7 @@ Driven by `/slice`, not by triage:
 
 - **Claim / start work**: move `Ready` → `In Progress`.
 - **Finish**: move `In Progress` → `Review`.
-- **Done**: a human `/slice` leaves the ticket in `Review`. Unattended `/afk` applies `Workflow.md` Close (cheap checks pass → `Done`).
+- **Done**: a human `/slice` leaves the ticket in `Review`. Unattended `/afk` moves it to `Done` when its cheap checks pass.
 
 ## Frontier (wayfinder-ready)
 
